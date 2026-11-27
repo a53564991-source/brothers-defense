@@ -76,8 +76,8 @@ jobs:
                   applicationId 'com.brothers.defense'
                   minSdk 23
                   targetSdk 34
-                  versionCode 1
-                  versionName '0.01'
+                  versionCode 2
+                  versionName '0.02'
               }
           }
           EOF
@@ -90,7 +90,7 @@ jobs:
                   android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
                   <activity
                       android:name=".MainActivity"
-                      android:screenOrientation="landscape"
+                      android:screenOrientation="portrait"
                       android:exported="true">
                       <intent-filter>
                           <action android:name="android.intent.action.MAIN"/>
