@@ -1,4 +1,4 @@
-const CACHE='defense-v019';
+const CACHE='defense-v021';
 const PAGE=new URL('./index.html',self.location.href).href;
 const LEGACY=new URL('./siwan-siwoo-defense.html',self.location.href).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.add(new Request(PAGE,{cache:'reload'}));await self.skipWaiting()})()));
